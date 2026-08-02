@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": 1785678225780,
+      "name": "Chandrika",
+      "email": "chandrika@gmail.com",
+      "password": "$2b$10$HBq37IS8NgLDzpgwcjxGp.XcQ0B/5umTzVwD5ycMuclAb8aucChU."
+    },
+    {
+      "id": 1785684821834,
+      "name": "Chandrika",
+      "email": "chandrika@test.com",
+      "password": "$2b$10$nysk93FK9z9MJ/3CEs7mQeoA7gU8kuLirrcRMBVka/7SA8vWTGm1G"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1785678666390,
+      "createdAt": "2026-08-02T13:51:06.390Z"
+    },
+    {
+      "id": 1785684884214,
+      "title": "My First Blog",
+      "content": "This is my first blog post",
+      "author": "Chandrika",
+      "createdAt": "2026-08-02T15:34:44.214Z"
+    },
+    {
+      "id": 1785684891490,
+      "title": "My First Blog",
+      "content": "This is my first blog post",
+      "author": "Chandrika",
+      "createdAt": "2026-08-02T15:34:51.491Z"
+    },
+    {
+      "id": 1785684960127,
+      "title": "My First Blog",
+      "content": "This is my first blog post",
+      "author": "Chandrika",
+      "createdAt": "2026-08-02T15:36:00.127Z"
+    }
+  ],
+  "comments": []
+}
